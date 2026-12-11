@@ -1,0 +1,5 @@
+Мене звати Дмитро Лисенко, живу в Одесі. Я Backend-розробник на стеку Microsoft.
+Основні мови: C# та SQL, також знаю JavaScript і React для адмін-панелей.
+Працюю з PostgreSQL, Redis, розгортаю сервіси в Docker та налаштовую CI/CD.
+Інструменти: Git, GitHub, Postman.
+Email: dmytro.lysenko@outlook.com, GitHub: https://github.com/dlysenko-dev

@@ -1,0 +1,6 @@
+Мене звати Тарас Бондаренко, проживаю у Києві. Я Backend-розробник з досвідом понад 2 роки.
+Основні мови програмування: Python та SQL. Для розробки REST API використовую Django і FastAPI.
+Маю досвід роботи з базами даних PostgreSQL та Redis, налаштовую Docker та CI/CD.
+У роботі користуюсь Git, GitHub, Postman та VS Code.
+Сильні сторони: командна робота та впевнена англійська мова.
+Контакти: taras.bondarenko@gmail.com, профіль: https://github.com/taras-backend

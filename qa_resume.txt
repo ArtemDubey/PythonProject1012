@@ -1,0 +1,5 @@
+Добрий день! Мене звати Максим Ковальчук, місто Харків. Шукаю позицію QA інженер.
+Маю базові знання Python та SQL для перевірки баз даних PostgreSQL і SQLite.
+Тестую REST API за допомогою Postman, працюю з Git, GitHub та VS Code.
+Маю досвід роботи в команді (командна робота), рівень англійська — Intermediate.
+Для зв'язку: maksym.qa@gmail.com, https://linkedin.com/in/maksym-kovalchuk

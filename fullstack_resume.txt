@@ -1,0 +1,5 @@
+Привіт! Я Ірина Савченко зі Львова, працюю як Fullstack-розробник у компанії SoftServe.
+Пишу на JavaScript, Python та SQL, створюю інтерфейси на React та бекенд на FastAPI.
+Працюю з PostgreSQL та SQLite, використовую Docker, Git і GitHub.
+Добре володію англійська мова, ціную командна робота.
+Пошта: iryna.savchenko@example.com, портфоліо: https://github.com/iryna-fs
